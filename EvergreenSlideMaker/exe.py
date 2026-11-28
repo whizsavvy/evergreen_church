@@ -13,8 +13,7 @@ today = datetime.datetime.now().strftime('%Y-%m-%d')
 
 exec(open("EvergreenSlideMaker/setting.py").read())
 
-hymn_list = ['놀라우신 은혜', '하늘에 계신 아버지' ,'태산을 넘어 험곡에 가도', '내 영혼이 은총 입어', '모든 열방 주 볼 때까지'
-, '내가 주인 삼은 모든 것', '나의 기도하는 것보다']
+hymn_list = ['내 영혼의 그윽히 깊은데서', '크신 내 주님', '주님 약속하신 말씀 위에서', '기대 / 그대 안에서', '주가 일하시네']
 def create_presentation(hymn_list=[]):
     prs = Presentation()
     prs.slide_width = Cm(33.867)
@@ -27,32 +26,44 @@ def create_presentation(hymn_list=[]):
     add_blank_slide(prs)
     add_hymn_slide(prs, hymn_list[0])
     add_hymn_slide(prs, hymn_list[1])
-
+    add_hymn_slide(prs, hymn_list[2])
     # add_image_slide(prs, pic_dic+'신앙고백.png')
     add_image_slide(prs, pic_dic+'2026_신앙고백1.JPG')
     add_image_slide(prs, pic_dic+'2026_신앙고백2.JPG')
     # add_card_slide(prs, input_text= '신앙고백', background_color='000000')
-    add_hymn_slide(prs, hymn_list[2])
     add_hymn_slide(prs, hymn_list[3])
-    add_hymn_slide(prs, hymn_list[4])
+
     add_blank_slide(prs)
    
-    add_bible_slide(prs, directory, "사무엘상", "15:1", "15:9")
-    add_subtitle_slide(prs, input_text="기름진 것과 좋은 것은 남기고 (사무엘상 15:1~9)")
+    add_bible_slide(prs, directory, "사무엘상", "16:1")
+    add_subtitle_slide(prs, input_text="내가 한 왕을 보았느니라 (사무엘상 16:1)")
     
-    add_bible_slide(prs, directory, "사무엘상", "15:3")
-    add_bible_slide(prs, directory, "사무엘상", "15:9")
-    add_bible_slide(prs, directory, "사무엘상", "15:15")
-    add_bible_slide(prs, directory, "사무엘상", "15:21")
-    add_bible_slide(prs, directory, "사무엘상", "15:12")
-    add_bible_slide(prs, directory, "사무엘상", "15:24")
-    add_bible_slide(prs, directory, "사무엘상", "15:22")
-    add_bible_slide(prs, directory, "사무엘상", "15:15")
-    add_bible_slide(prs, directory, "사무엘상", "15:21")
-    add_bible_slide(prs, directory, "사무엘상", "15:24")
-    add_bible_slide(prs, directory, "사무엘상", "15:30")
+    add_subtitle_slide(prs, input_text="1. 하나님은 새 일을 준비하고 계신다")
+    add_bible_slide(prs, directory, "사무엘상", "16:1")
+    add_subtitle_slide(prs, input_text="내가 그의 아들 중에서 한 왕을 보았느니라")
+    add_subtitle_slide(prs, input_text="뿔에 기름을 채워 가지고 가라")
+    
+    add_subtitle_slide(prs, input_text="2. 하나님께서는 사람의 중심을 보신다")
+    add_bible_slide(prs, directory, "사무엘상", "16:6")
+    add_bible_slide(prs, directory, "사무엘상", "16:7")
+    add_bible_slide(prs, directory, "사도행전", "13:22")
+    add_subtitle_slide(prs, input_text="사람은 외모를 보거니와")
+    add_bible_slide(prs, directory, "시편", "51:17")
+    add_bible_slide(prs, directory, "히브리서", "6:10")
+    add_bible_slide(prs, directory, "마태복음", "10:42")
+    
+    add_subtitle_slide(prs, input_text="3. 하나님께서 부르신 사람에게 성령으로 함께하신다")
+    add_bible_slide(prs, directory, "사무엘상", "16:11")
+    add_bible_slide(prs, directory, "시편", "78:70", "78:72")
+    add_bible_slide(prs, directory, "누가복음", "16:10")
+    add_bible_slide(prs, directory, "사무엘상", "16:12")
+    add_subtitle_slide(prs, input_text="이가 그니 일어나 기름을 부으라")
+    add_bible_slide(prs, directory, "사무엘상", "16:13")
+    add_subtitle_slide(prs, input_text="사명은 성령의 능력으로 감당하는 것")
+    add_bible_slide(prs, directory, "스가랴", "4:6")
+    add_bible_slide(prs, directory, "사도행전", "1:8")
 
-    add_hymn_slide(prs, hymn_list[5])
+    add_hymn_slide(prs, hymn_list[4])
     
     # add_card_slide(prs, input_text= '성찬')
     # add_hymn_slide(prs,  '나 같은 죄인 살리신')
