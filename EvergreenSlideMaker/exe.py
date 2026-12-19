@@ -13,7 +13,7 @@ today = datetime.datetime.now().strftime('%Y-%m-%d')
 
 exec(open("EvergreenSlideMaker/setting.py").read())
 
-hymn_list = ['그 크신 하나님의 사랑', '찬양 중에 눈을 들어', '마음 속에 근심 있는 사람', '지극히 높으신 주']
+hymn_list = ['영접송', '천사들의 노래가 하늘에서 울리네' , '죄에서 자유를 얻게 함은', '주 예수 내 산 소망']
 def create_presentation(hymn_list=[]):
     prs = Presentation()
     prs.slide_width = Cm(33.867)
@@ -36,10 +36,36 @@ def create_presentation(hymn_list=[]):
 
     add_blank_slide(prs)
    
-    
+    add_bible_slide(prs, directory, "요한복음", "1:14", "1:18")
+    add_subtitle_slide(prs, input_text="우리 가운데 거하시매 (요한복음 1:14~18)")
+    add_subtitle_slide(prs, input_text="1. 말씀이 육신이 되셨습니다")
+    add_bible_slide(prs, directory, "요한복음", "1:14")
+    add_subtitle_slide(prs, input_text="1) 우리의 삶을 경험하셨습니다")
+    add_bible_slide(prs, directory, "마태복음", "4:2")
+    add_bible_slide(prs, directory, "요한복음", "4:6")
+    add_bible_slide(prs, directory, "마가복음", "4:38")
+    add_bible_slide(prs, directory, "요한복음", "11:35")
+    add_bible_slide(prs, directory, "히브리서", "4:15")
+    add_subtitle_slide(prs, input_text="2) 하나님께서는 우리의 현실 속으로 들어오셨습니다")
+    add_subtitle_slide(prs, input_text="2. 우리 가운데 거하셨습니다")
+    add_subtitle_slide(prs, input_text="1) 우리 가운데 장막을 치신 하나님")
+    add_bible_slide(prs, directory, "출애굽기", "25:8")
+    add_subtitle_slide(prs, input_text="구약의 성막과 성육신하신 예수님")
+    add_subtitle_slide(prs, input_text="2) 예수님께서는 사람들의 삶 속에 거하셨습니다")
+    add_subtitle_slide(prs, input_text="3) 하나님의 함께하심을 어떻게 경험할 수 있을까요?")
+    add_bible_slide(prs, directory, "요한복음", "14:16", "14:17")
+    add_subtitle_slide(prs, input_text="3. 은혜 위에 은혜를 주셨습니다")
+    add_bible_slide(prs, directory, "요한복음", "1:16")
+    add_subtitle_slide(prs, input_text="1) 충만하신 분으로부터 받는 은혜")
+    add_bible_slide(prs, directory, "요한복음", "1:17")    
+    add_subtitle_slide(prs, input_text="2) 은혜는 우리의 과거와 현재를 새롭게 합니다")
+    add_subtitle_slide(prs, input_text="3) 예수님을 통해 하나님을 알게 됩니다")
+    add_bible_slide(prs, directory, "요한복음", "1:18")
+    add_subtitle_slide(prs, input_text="4) 받은 은혜를 흘려 보내는 성탄절")
+    add_bible_slide(prs, directory, "요한복음", "1:11", "1:12")
 
-    add_hymn_slide(prs,  '약할 때 강함되시네')
-    add_hymn_slide(prs,  '나의 모든 행실을')
+    add_hymn_slide(prs,  '나의 하나님')
+
     
     # add_card_slide(prs, input_text= '성찬')
     # add_hymn_slide(prs,  '나 같은 죄인 살리신')
@@ -47,7 +73,7 @@ def create_presentation(hymn_list=[]):
     add_card_slide(prs, input_text= '광고')
     # add_card_slide(prs, input_text= '파송기도 및 축복')
     # add_hymn_slide(prs, hymn_list[7])
-    add_hymn_slide(prs,  '창조의 아버지')
+    add_hymn_slide(prs,  '참 반가운 성도여')
     
     add_card_slide(prs, input_text= '축도')
 
